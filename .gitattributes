@@ -1,0 +1,4 @@
+*.csv filter=lfs diff=lfs merge=lfs -text
+*.ubyte filter=lfs diff=lfs merge=lfs -text
+*.idx3-ubyte filter=lfs diff=lfs merge=lfs -text
+*.idx1-ubyte filter=lfs diff=lfs merge=lfs -text
